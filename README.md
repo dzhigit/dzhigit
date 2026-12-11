@@ -16,12 +16,9 @@
 ---
 
 ### 📊 GitHub Stats
-<p align="center">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dzhigit&show_icons=true&locale=en&layout=compact" alt="dzhigit top languages" width="48%" />
-  <img align="right" src="https://github-readme-stats.vercel.app/api?username=dzhigit&show_icons=true&locale=en" alt="dzhigit github stats" width="48%" />
+<p  align="center">
+<b>Always learning. Always building.</b>
 </p>
-
-<br clear="both" />
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dzhigit" alt="dzhigit streak stats" />

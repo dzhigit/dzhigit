@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/React+TS-informational?style=for-the-badge&logo=React" alt="React TS" />
 </p>
 
+[![Socket Badge](https://badge.socket.dev/npm/package/@altynz/bridge/0.1.0)](https://badge.socket.dev/npm/package/@altynz/bridge/0.1.0)
 ---
 
 ### 📊 GitHub Stats
